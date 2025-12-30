@@ -1,0 +1,7 @@
+{
+  "name": "WardrobeAI",
+  "description": "An AI-powered personal wardrobe stylist and closet manager.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

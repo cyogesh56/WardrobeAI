@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>WardrobeAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              // Dark Mode Palette
+              dark: {
+                bg: '#0A0F1F',
+                surface: '#111420',
+                border: '#2D3446',
+                divider: '#1E2330',
+                text: '#FFFFFF',
+                subtext: '#D6DAE5',
+                muted: '#8A94AC',
+                gold: '#D4B46F',
+                goldText: '#F2D399',
+                success: '#62A36C',
+                error: '#D96A6A',
+              },
+              // Light Mode Palette
+              light: {
+                bg: '#F8F4EF',
+                surface: '#FFFFFF',
+                panel: '#EEF0F7',
+                border: '#C3C8D6',
+                divider: '#DDE1EB',
+                text: '#1A1C25',
+                subtext: '#4A5568',
+                muted: '#7A859C',
+                gold: '#B18F55',
+                goldText: '#8A6F44',
+                success: '#4E8B58',
+                error: '#C14B4B',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out',
+              'slide-up': 'slideUp 0.5s ease-out',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { transform: 'translateY(20px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar hiding for cleaner UI */
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/"
+  }
+}
+</script>
+</head>
+  <body class="bg-light-bg dark:bg-dark-bg text-light-text dark:text-dark-text transition-colors duration-300 antialiased">
+    <div id="root"></div>
+  </body>
+</html>
